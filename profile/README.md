@@ -9,14 +9,19 @@ to reduce redundant duplication per each repository below goes common informatio
 > e.g. `project/dependencies/q-tee/<LIBRARY_NAME>`
 
 - installation using Git Submodules:
-run the following command in the Git batch to install particular library into your project:
+run the following command in the Git Bash to install particular library into your project:
 ```sh
 git submodule add https://github.com/q-tee/<LIBRARY_NAME> [OPTIONAL_PATH]
 git submodule update --init
 ```
 
+to checkout submodules to the remote tracking branch, run the following command in the Git Bash:
+```sh
+git submodule update --recursive --remote [OPTIONAL_NAME]
+```
+
 - manual installation:
-run the following command in the Git batch to download particular library into your project:
+run the following command in the Git Bash to download particular library into your project:
 ```sh
 git clone https://github.com/q-tee/<LIBRARY_NAME> [OPTIONAL_PATH]
 ```
